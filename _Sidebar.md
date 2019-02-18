@@ -1,69 +1,71 @@
-[Array](https://github.com/openset/leetcode/tree/master/tag/array/README.md) (数组)
+[Array](https://github.com/openset/leetcode/tree/master/tag/array/README.md "数组")
 
-[Dynamic Programming](https://github.com/openset/leetcode/tree/master/tag/dynamic-programming/README.md) (动态规划)
+[Dynamic Programming](https://github.com/openset/leetcode/tree/master/tag/dynamic-programming/README.md "动态规划")
 
-[Math](https://github.com/openset/leetcode/tree/master/tag/math/README.md) (数学)
+[Math](https://github.com/openset/leetcode/tree/master/tag/math/README.md "数学")
 
-[String](https://github.com/openset/leetcode/tree/master/tag/string/README.md) (字符串)
+[String](https://github.com/openset/leetcode/tree/master/tag/string/README.md "字符串")
 
-[Tree](https://github.com/openset/leetcode/tree/master/tag/tree/README.md) (树)
+[Tree](https://github.com/openset/leetcode/tree/master/tag/tree/README.md "树")
 
-[Hash Table](https://github.com/openset/leetcode/tree/master/tag/hash-table/README.md) (哈希表)
+[Hash Table](https://github.com/openset/leetcode/tree/master/tag/hash-table/README.md "哈希表")
 
-[Depth-first Search](https://github.com/openset/leetcode/tree/master/tag/depth-first-search/README.md) (深度优先搜索)
+[Depth-first Search](https://github.com/openset/leetcode/tree/master/tag/depth-first-search/README.md "深度优先搜索")
 
-[Binary Search](https://github.com/openset/leetcode/tree/master/tag/binary-search/README.md) (二分查找)
+[Binary Search](https://github.com/openset/leetcode/tree/master/tag/binary-search/README.md "二分查找")
 
-[Two Pointers](https://github.com/openset/leetcode/tree/master/tag/two-pointers/README.md) (双指针)
+[Two Pointers](https://github.com/openset/leetcode/tree/master/tag/two-pointers/README.md "双指针")
 
-[Breadth-first Search](https://github.com/openset/leetcode/tree/master/tag/breadth-first-search/README.md) (广度优先搜索)
+[Breadth-first Search](https://github.com/openset/leetcode/tree/master/tag/breadth-first-search/README.md "广度优先搜索")
 
-[Greedy](https://github.com/openset/leetcode/tree/master/tag/greedy/README.md) (贪心算法)
+[Greedy](https://github.com/openset/leetcode/tree/master/tag/greedy/README.md "贪心算法")
 
-[Stack](https://github.com/openset/leetcode/tree/master/tag/stack/README.md) (栈)
+[Stack](https://github.com/openset/leetcode/tree/master/tag/stack/README.md "栈")
 
-[Backtracking](https://github.com/openset/leetcode/tree/master/tag/backtracking/README.md) (回溯算法)
+[Backtracking](https://github.com/openset/leetcode/tree/master/tag/backtracking/README.md "回溯算法")
 
-[Design](https://github.com/openset/leetcode/tree/master/tag/design/README.md) (设计)
+[Design](https://github.com/openset/leetcode/tree/master/tag/design/README.md "设计")
 
-[Linked List](https://github.com/openset/leetcode/tree/master/tag/linked-list/README.md) (链表)
+[Linked List](https://github.com/openset/leetcode/tree/master/tag/linked-list/README.md "链表")
 
-[Bit Manipulation](https://github.com/openset/leetcode/tree/master/tag/bit-manipulation/README.md) (位运算)
+[Bit Manipulation](https://github.com/openset/leetcode/tree/master/tag/bit-manipulation/README.md "位运算")
 
-[Heap](https://github.com/openset/leetcode/tree/master/tag/heap/README.md) (堆)
+[Heap](https://github.com/openset/leetcode/tree/master/tag/heap/README.md "堆")
 
-[Sort](https://github.com/openset/leetcode/tree/master/tag/sort/README.md) (排序)
+[Sort](https://github.com/openset/leetcode/tree/master/tag/sort/README.md "排序")
 
-[Graph](https://github.com/openset/leetcode/tree/master/tag/graph/README.md) (图)
+[Graph](https://github.com/openset/leetcode/tree/master/tag/graph/README.md "图")
 
-[Union Find](https://github.com/openset/leetcode/tree/master/tag/union-find/README.md) (并查集)
+[Union Find](https://github.com/openset/leetcode/tree/master/tag/union-find/README.md "并查集")
 
-[Divide and Conquer](https://github.com/openset/leetcode/tree/master/tag/divide-and-conquer/README.md) (分治算法)
+[Divide and Conquer](https://github.com/openset/leetcode/tree/master/tag/divide-and-conquer/README.md "分治算法")
 
-[Binary Search Tree](https://github.com/openset/leetcode/tree/master/tag/binary-search-tree/README.md) (二叉搜索树)
+[Binary Search Tree](https://github.com/openset/leetcode/tree/master/tag/binary-search-tree/README.md "二叉搜索树")
 
-[Trie](https://github.com/openset/leetcode/tree/master/tag/trie/README.md) (字典树)
+[Trie](https://github.com/openset/leetcode/tree/master/tag/trie/README.md "字典树")
 
-[Recursion](https://github.com/openset/leetcode/tree/master/tag/recursion/README.md) (递归)
+[Recursion](https://github.com/openset/leetcode/tree/master/tag/recursion/README.md "递归")
 
-[Queue](https://github.com/openset/leetcode/tree/master/tag/queue/README.md) (队列)
+[Queue](https://github.com/openset/leetcode/tree/master/tag/queue/README.md "队列")
 
-[Segment Tree](https://github.com/openset/leetcode/tree/master/tag/segment-tree/README.md) (线段树)
+[Segment Tree](https://github.com/openset/leetcode/tree/master/tag/segment-tree/README.md "线段树")
 
 [Random](https://github.com/openset/leetcode/tree/master/tag/random/README.md)
 
-[Binary Indexed Tree](https://github.com/openset/leetcode/tree/master/tag/binary-indexed-tree/README.md) (树状数组)
+[Binary Indexed Tree](https://github.com/openset/leetcode/tree/master/tag/binary-indexed-tree/README.md "树状数组")
 
-[Minimax](https://github.com/openset/leetcode/tree/master/tag/minimax/README.md) (极小化极大)
+[Minimax](https://github.com/openset/leetcode/tree/master/tag/minimax/README.md "极小化极大")
 
-[Topological Sort](https://github.com/openset/leetcode/tree/master/tag/topological-sort/README.md) (拓扑排序)
+[Topological Sort](https://github.com/openset/leetcode/tree/master/tag/topological-sort/README.md "拓扑排序")
 
-[Brainteaser](https://github.com/openset/leetcode/tree/master/tag/brainteaser/README.md) (脑筋急转弯)
+[Brainteaser](https://github.com/openset/leetcode/tree/master/tag/brainteaser/README.md "脑筋急转弯")
 
-[Geometry](https://github.com/openset/leetcode/tree/master/tag/geometry/README.md) (几何)
+[Geometry](https://github.com/openset/leetcode/tree/master/tag/geometry/README.md "几何")
 
 [Map](https://github.com/openset/leetcode/tree/master/tag/map/README.md)
 
 [Rejection Sampling](https://github.com/openset/leetcode/tree/master/tag/rejection-sampling/README.md)
 
-[Reservoir Sampling](https://github.com/openset/leetcode/tree/master/tag/reservoir-sampling/README.md) (蓄水池抽样)
+[Reservoir Sampling](https://github.com/openset/leetcode/tree/master/tag/reservoir-sampling/README.md "蓄水池抽样")
+
+[Memoization](https://github.com/openset/leetcode/tree/master/tag/memoization/README.md "记忆化")
